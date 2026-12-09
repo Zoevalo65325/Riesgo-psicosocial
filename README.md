@@ -1,1 +1,1 @@
-# Riesgo-psicosocial
+Pagina creada con fines únicamente educativos. Diseñada mediante herramientas de automatización que permitieron crear esta presentación estéticamente presentable. Si deseas una igual puedes contactarme
